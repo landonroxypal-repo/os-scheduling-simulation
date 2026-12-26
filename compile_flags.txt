@@ -1,0 +1,6 @@
+--target=x86_64-w64-mingw32
+--sysroot=C:/msys64/ucrt64
+-std=c17
+-pthread
+-Iinclude
+-I../include
